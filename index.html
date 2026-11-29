@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>College Bookshop</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <header>
+        <h1>📚 Campus Bookshop</h1>
+        <p>Your One Stop Book Store</p>
+    </header>
+
+    <h2>Available Books</h2>
+
+    <div class="book-container">
+
+        <div class="book">
+            <img src="https://covers.openlibrary.org/b/isbn/9780439708180-L.jpg" alt="Harry Potter">
+            <h3>Harry Potter</h3>
+            <p>Author: J.K. Rowling</p>
+            <p>Price: ₹450</p>
+            <button onclick="addToCart('Harry Potter', 450)">
+                Add to Cart
+            </button>
+        </div>
+
+        <div class="book">
+            <img src="https://covers.openlibrary.org/b/isbn/9780735211292-L.jpg" alt="Atomic Habits">
+            <h3>Atomic Habits</h3>
+            <p>Author: James Clear</p>
+            <p>Price: ₹350</p>
+            <button onclick="addToCart('Atomic Habits', 350)">
+                Add to Cart
+            </button>
+        </div>
+
+        <div class="book">
+            <img src="https://covers.openlibrary.org/b/isbn/9780062315007-L.jpg" alt="The Alchemist">
+            <h3>The Alchemist</h3>
+            <p>Author: Paulo Coelho</p>
+            <p>Price: ₹300</p>
+            <button onclick="addToCart('The Alchemist', 300)">
+                Add to Cart
+            </button>
+        </div>
+
+        <div class="book">
+            <img src="https://covers.openlibrary.org/b/isbn/9788173711466-L.jpg" alt="Wings of Fire">
+            <h3>Wings of Fire</h3>
+            <p>Author: A.P.J. Abdul Kalam</p>
+            <p>Price: ₹250</p>
+            <button onclick="addToCart('Wings of Fire', 250)">
+                Add to Cart
+            </button>
+        </div>
+
+        <div class="book">
+            <img src="https://covers.openlibrary.org/b/isbn/9780547928227-L.jpg" alt="The Hobbit">
+            <h3>The Hobbit</h3>
+            <p>Author: J.R.R. Tolkien</p>
+            <p>Price: ₹400</p>
+            <button onclick="addToCart('The Hobbit', 400)">
+                Add to Cart
+            </button>
+        </div>
+
+    </div>
+
+    <div class="cart">
+        <h2>🛒 Shopping Cart</h2>
+
+        <ul id="cart-items">
+            <li>No books added yet.</li>
+        </ul>
+
+        <h3>Total Price: ₹<span id="total">0</span></h3>
+
+        <button class="clear-btn" onclick="clearCart()">
+            Clear Cart
+        </button>
+    </div>
+
+    <script src="index.js"></script>
+
+</body>
+</html>
